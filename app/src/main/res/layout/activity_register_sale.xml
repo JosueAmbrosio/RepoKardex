@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.activities.RegisterSaleActivity">
+
+    <include
+        android:id="@+id/header"
+        layout="@layout/header"/>
+
+    <TextView
+        android:id="@+id/tvRegisterSale"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Registrar nueva venta"
+        android:textSize="22dp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@id/header"/>
+
+    <LinearLayout
+        android:id="@+id/linearCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@id/tvRegisterSale">
+        <TextView
+            android:id="@+id/tvChooseOptionCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Selecciona una categoría:"
+            android:textSize="18dp"
+            android:textColor="@color/black"
+            app:layout_constraintTop_toBottomOf="@id/tvCategory"/>
+
+        <Spinner
+            android:id="@+id/spnOptionCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginTop="10dp"
+            android:paddingVertical="12dp"
+            android:background="@drawable/rectangle_border"
+            app:layout_constraintTop_toBottomOf="@id/tvChooseOption"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/linearProduct"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="@+id/linearCategory"
+        app:layout_constraintStart_toStartOf="@+id/linearCategory"
+        app:layout_constraintTop_toBottomOf="@id/linearCategory">
+
+        <TextView
+            android:id="@+id/tvChooseOptionProduct"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Selecciona un producto:"
+            android:textColor="@color/black"
+            android:textSize="18dp"
+            app:layout_constraintTop_toBottomOf="@id/tvCategory" />
+
+        <Spinner
+            android:id="@+id/spnOptionProduct"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/rectangle_border"
+            android:gravity="center"
+            android:paddingVertical="12dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvChooseOption" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/linearPriceProduct"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        app:layout_constraintEnd_toEndOf="@+id/linearCategory"
+        app:layout_constraintStart_toStartOf="@+id/linearCategory"
+        app:layout_constraintTop_toBottomOf="@id/linearProduct"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Precio del producto:"
+            android:textColor="@color/black"
+            android:textSize="18dp"
+            app:layout_constraintTop_toBottomOf="@id/tvCategory" />
+
+        <TextView
+            android:id="@+id/tvPriceProduct"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rectangle_border"
+            android:paddingVertical="12dp"
+            android:paddingStart="10dp"
+            android:layout_marginTop="10dp"
+            android:textSize="15dp"
+            android:text="S/000.00"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/linearAmountProduct"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        app:layout_constraintEnd_toEndOf="@+id/linearCategory"
+        app:layout_constraintStart_toStartOf="@+id/linearCategory"
+        app:layout_constraintTop_toBottomOf="@id/linearPriceProduct"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/tvAmountProduct"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Cantidad vendida:"
+            android:textColor="@color/black"
+            android:textSize="18dp"
+            app:layout_constraintTop_toBottomOf="@id/tvCategory" />
+
+        <EditText
+            android:id="@+id/edtAmountProduct"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rectangle_border"
+            android:paddingVertical="12dp"
+            android:paddingStart="10dp"
+            android:layout_marginTop="10dp"
+            android:textSize="15dp"
+            android:text="00"
+            android:inputType="number"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnNewInvestment"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/button_yellow"
+        app:layout_constraintEnd_toEndOf="@+id/linearCategory"
+        app:layout_constraintStart_toStartOf="@+id/linearCategory"
+        android:text="Agregar nueva inversión"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/linearAmountProduct"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

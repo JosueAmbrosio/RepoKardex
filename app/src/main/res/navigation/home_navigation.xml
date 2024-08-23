@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/home_navigation"
+    app:startDestination="@id/saleHistoryFragment">
+
+    <fragment
+        android:id="@+id/saleHistoryFragment"
+        android:name="josue.ambrosio.kardex.ui.fragments.SaleHistoryFragment"
+        android:label="Historial de Ventas"
+        tools:layout="@layout/fragment_sale_history" >
+        <action
+            android:id="@+id/action_saleHistoryFragment_to_productHistoryFragment"
+            app:destination="@id/productHistoryFragment" />
+        <action
+            android:id="@+id/action_saleHistoryFragment_to_debtHistoryFragment"
+            app:destination="@id/debtHistoryFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/productHistoryFragment"
+        android:name="josue.ambrosio.kardex.ui.fragments.ProductHistoryFragment"
+        android:label="Historial de Productos"
+        tools:layout="@layout/fragment_product_history" >
+        <action
+            android:id="@+id/action_productHistoryFragment_to_saleHistoryFragment"
+            app:destination="@id/saleHistoryFragment" />
+        <action
+            android:id="@+id/action_productHistoryFragment_to_debtHistoryFragment"
+            app:destination="@id/debtHistoryFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/debtHistoryFragment"
+        android:name="josue.ambrosio.kardex.ui.fragments.DebtHistoryFragment"
+        android:label="Historial de Pagos"
+        tools:layout="@layout/fragment_debt_history" >
+        <action
+            android:id="@+id/action_debtHistoryFragment_to_saleHistoryFragment"
+            app:destination="@id/saleHistoryFragment" />
+        <action
+            android:id="@+id/action_debtHistoryFragment_to_productHistoryFragment"
+            app:destination="@id/productHistoryFragment" />
+    </fragment>
+</navigation>

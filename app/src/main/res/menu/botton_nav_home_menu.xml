@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/saleHistoryFragment"
+        android:icon="@drawable/ic_register"
+        android:title="Ventas" />
+    <item
+        android:id="@+id/productHistoryFragment"
+        android:icon="@drawable/ic_buy"
+        android:title="Productos" />
+    <item
+        android:id="@+id/debtHistoryFragment"
+        android:icon="@drawable/ic_debt"
+        android:title="Pagos" />
+</menu>
