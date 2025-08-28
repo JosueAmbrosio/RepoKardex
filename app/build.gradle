@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace 'josue.ambrosio.kardex'
+    namespace 'juan.suyon.kardex'
     compileSdk 34
 
     defaultConfig {
-        applicationId "josue.ambrosio.kardex"
+        applicationId 'juan.leon.kardex'
         minSdk 24
         targetSdk 34
         versionCode 1
