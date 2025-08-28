@@ -47,6 +47,25 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginBottom="16dp"
+        android:text="Descripción:"
+        android:textSize="16dp"
+        android:textColor="@color/black"/>
+
+    <EditText
+        android:id="@+id/edtDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="12dp"
+        android:paddingStart="16dp"
+        android:background="@drawable/rectangle_border"
+        android:hint="Descripción"
+        android:inputType="text"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
         android:text="Pendiente:"
         android:textSize="16dp"
         android:textColor="@color/black"/>
