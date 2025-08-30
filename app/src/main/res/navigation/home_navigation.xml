@@ -7,7 +7,7 @@
 
     <fragment
         android:id="@+id/saleHistoryFragment"
-        android:name="juan.suyon.kardex.ui.fragments.SaleHistoryFragment"
+        android:name="briefcase.pro.kardex.ui.fragments.SaleHistoryFragment"
         android:label="Historial de Ventas"
         tools:layout="@layout/fragment_sale_history" >
         <action
@@ -20,7 +20,7 @@
 
     <fragment
         android:id="@+id/productHistoryFragment"
-        android:name="juan.suyon.kardex.ui.fragments.ProductHistoryFragment"
+        android:name="briefcase.pro.kardex.ui.fragments.ProductHistoryFragment"
         android:label="Historial de Productos"
         tools:layout="@layout/fragment_product_history" >
         <action
@@ -33,7 +33,7 @@
 
     <fragment
         android:id="@+id/debtHistoryFragment"
-        android:name="juan.suyon.kardex.ui.fragments.DebtHistoryFragment"
+        android:name="briefcase.pro.kardex.ui.fragments.DebtHistoryFragment"
         android:label="Historial de Pagos"
         tools:layout="@layout/fragment_debt_history" >
         <action

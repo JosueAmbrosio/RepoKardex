@@ -1,94 +1,127 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:orientation="vertical"
+    android:layout_height="match_parent"
     android:padding="16dp">
 
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginBottom="16dp"
-        android:text="Nombre y apellido:"
-        android:textSize="16dp"
-        android:textColor="@color/black"/>
-
-    <EditText
-        android:id="@+id/edtName"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:paddingVertical="12dp"
-        android:paddingStart="16dp"
-        android:background="@drawable/rectangle_border"
-        android:hint="Nombre"
-        android:inputType="text"
-        android:focusable="false"
-        android:focusableInTouchMode="false"
-        android:layout_marginBottom="16dp"/>
-
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginBottom="16dp"
-        android:text="Pendiente:"
-        android:textSize="16dp"
-        android:textColor="@color/black"/>
-
-    <EditText
-        android:id="@+id/edtdebt"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:paddingVertical="12dp"
-        android:paddingStart="16dp"
-        android:background="@drawable/rectangle_border"
-        android:hint="Pendiente"
-        android:inputType="numberDecimal"
-        android:focusable="false"
-        android:focusableInTouchMode="false"
-        android:layout_marginBottom="16dp"/>
-
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginBottom="16dp"
-        android:text="Dinero:"
-        android:textSize="16dp"
-        android:textColor="@color/black"/>
-
-    <EditText
-        android:id="@+id/edtMoney"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:paddingVertical="12dp"
-        android:paddingStart="16dp"
-        android:background="@drawable/rectangle_border"
-        android:hint="Dinero"
-        android:inputType="numberDecimal"
-        android:layout_marginBottom="16dp"/>
-
     <LinearLayout
-        android:id="@+id/linearOptions"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_weight="2"
-        android:orientation="horizontal">
-        <Button
-            android:id="@+id/btnPayment"
+        android:orientation="vertical">
+
+        <!-- Nombre y Apellido -->
+        <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:layout_marginEnd="15dp"
-            android:background="@drawable/button_yellow"
-            android:text="Pago"/>
-        <Button
-            android:id="@+id/btnIncrement"
+            android:layout_marginBottom="8dp"
+            android:text="Nombre y apellido:"
+            android:textSize="16sp"
+            android:textColor="@color/black"/>
+
+        <EditText
+            android:id="@+id/edtName"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:layout_marginStart="15dp"
-            android:background="@drawable/button_yellow"
-            android:text="Incremento"/>
+            android:paddingVertical="12dp"
+            android:paddingStart="16dp"
+            android:background="@drawable/rectangle_border"
+            android:hint="Nombre"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Pendiente -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Pendiente:"
+            android:textSize="16sp"
+            android:textColor="@color/black"/>
+
+        <EditText
+            android:id="@+id/edtDebt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingVertical="12dp"
+            android:paddingStart="16dp"
+            android:background="@drawable/rectangle_border"
+            android:hint="Pendiente"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Dinero (pago actual) -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Dinero:"
+            android:textSize="16sp"
+            android:textColor="@color/black"/>
+
+        <EditText
+            android:id="@+id/edtMoney"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingVertical="12dp"
+            android:paddingStart="16dp"
+            android:background="@drawable/rectangle_border"
+            android:hint="Dinero"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Fecha de próximo pago (ocultable si es pago total) -->
+        <LinearLayout
+            android:id="@+id/layoutPaymentDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="Fecha de pago:"
+                android:textSize="16sp"
+                android:textColor="@color/black"/>
+
+            <EditText
+                android:id="@+id/edtPaymentDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingVertical="12dp"
+                android:paddingStart="16dp"
+                android:background="@drawable/rectangle_border"
+                android:hint="Seleccionar fecha"
+                android:focusable="false"
+                android:clickable="true"/>
+        </LinearLayout>
+
+        <!-- Botones -->
+        <LinearLayout
+            android:id="@+id/linearOptions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnPayment"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="15dp"
+                android:background="@drawable/button_yellow"
+                android:text="Pago"/>
+
+            <Button
+                android:id="@+id/btnIncrement"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="15dp"
+                android:background="@drawable/button_yellow"
+                android:text="Incremento"/>
+        </LinearLayout>
     </LinearLayout>
-
-
-</LinearLayout>
+</ScrollView>
